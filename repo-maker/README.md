@@ -1,6 +1,6 @@
 # repo-maker
 
-> Also published on its own at [humblecoachai/repo-maker](https://github.com/humblecoachai/repo-maker). This copy is part of the [claude-skills](../README.md) collection.
+> Also published on its own at [humblecoachai/repo-maker](https://github.com/humblecoachai/repo-maker). This copy is part of the [ai-skills](../README.md) collection.
 
 A Claude Code skill that sets up GitHub repos for you. You say what the project is in plain words, it shows you a plan, and after you say go it runs the GitHub commands itself.
 

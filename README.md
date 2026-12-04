@@ -22,13 +22,13 @@ I've tested these in Claude. In the other tools they use the same standard forma
 
 ## Install in Claude Code
 
-The easy way: open Claude Code and say "install the skill-builder skill from github.com/humblecoachai/claude-skills" (swap in any skill name).
+The easy way: open Claude Code and say "install the skill-builder skill from github.com/humblecoachai/ai-skills" (swap in any skill name).
 
 By hand, from a terminal:
 
 ```bash
-git clone https://github.com/humblecoachai/claude-skills.git
-cp -r claude-skills/skill-builder ~/.claude/skills/
+git clone https://github.com/humblecoachai/ai-skills.git
+cp -r ai-skills/skill-builder ~/.claude/skills/
 ```
 
 That makes it available in every project. To add it to one project only, copy the folder into that project's `.claude/skills/` folder instead. Then type `/skill-builder` or just ask for what it does.
@@ -46,10 +46,10 @@ The skills marked "with a terminal" or "Claude Code" won't run in the app.
 Each tool keeps skills in its own folder, so the simplest route is the free community [skills installer](https://github.com/vercel-labs/skills), which knows where each one looks. You need [Node.js](https://nodejs.org) installed. From a terminal in your project:
 
 ```bash
-npx skills add humblecoachai/claude-skills --skill prompt-generator
+npx skills add humblecoachai/ai-skills --skill prompt-generator
 ```
 
-It asks which tools to install into. Add `-g` to install for all your projects instead of just this one. You can also ask your coding agent to "install the prompt-generator skill from github.com/humblecoachai/claude-skills."
+It asks which tools to install into. Add `-g` to install for all your projects instead of just this one. You can also ask your coding agent to "install the prompt-generator skill from github.com/humblecoachai/ai-skills."
 
 ## How these are checked
 
