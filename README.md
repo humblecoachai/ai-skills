@@ -1,16 +1,24 @@
-# Claude Skills
+# Skills
 
-Seven skills I built for my own work with Claude, cleaned up so they work for anyone. Each one is a folder you can drop into Claude Code or upload to the Claude app.
+Seven skills I built for my own work with AI, cleaned up so they work for anyone. Each one is a folder with a `SKILL.md` file, the open [Agent Skills](https://agentskills.io) format, so most of them run in Claude and in other AI tools that read skills.
 
 | Skill | What it does | Works in |
 |---|---|---|
-| [prompt-generator](prompt-generator/) | Turns a rough idea into one structured, ready-to-use prompt with checks against made-up facts built in. | Claude Code and the Claude app |
-| [skill-builder](skill-builder/) | Builds a new skill through a short interview, or audits one you already have against Anthropic's current rules. | Claude Code and the Claude app |
-| [fable-mode](fable-mode/) | Loads a 10-part reasoning manual so Claude answers first, labels its guesses, re-checks numbers, and tells you what it didn't verify. | Claude Code and the Claude app |
-| [resume-builder](resume-builder/) | Interviews you like an HR coach to pull out the work your resume is missing, then lays out targeted versions you write in your own words. | Claude Code and the Claude app |
-| [resume-optimizer](resume-optimizer/) | Tunes a finished resume to one job posting so applicant tracking systems read it right, and lists the gaps it won't fake. | Claude Code and the Claude app |
-| [repo-maker](repo-maker/) | Creates and sets up a GitHub repo from one plain sentence, with the right starter files and safe defaults. | Claude Code only |
-| [watermarks-remover](watermarks-remover/) | Strips technical AI watermark signals from your own work through a local open-source service, before a real rewrite. | Claude Code only |
+| [prompt-generator](prompt-generator/) | Turns a rough idea into one structured, ready-to-use prompt with checks against made-up facts built in. | Any skills tool |
+| [fable-mode](fable-mode/) | Loads a 10-part reasoning manual so the AI answers first, labels its guesses, re-checks numbers, and tells you what it didn't verify. | Any skills tool |
+| [resume-builder](resume-builder/) | Interviews you like an HR coach to pull out the work your resume is missing, then lays out targeted versions you write in your own words. | Any skills tool |
+| [resume-optimizer](resume-optimizer/) | Tunes a finished resume to one job posting so applicant tracking systems read it right, and lists the gaps it won't fake. | Any skills tool |
+| [watermarks-remover](watermarks-remover/) | Strips technical AI watermark signals from your own work through a local open-source service, before a real rewrite. | Any skills tool with a terminal |
+| [skill-builder](skill-builder/) | Builds a new Claude skill through a short interview, or audits one you already have against Anthropic's current rules. | Claude |
+| [repo-maker](repo-maker/) | Creates and sets up a GitHub repo from one plain sentence, with the right starter files and safe defaults. | Claude Code |
+
+**What the labels mean**
+- **Any skills tool:** Claude (Claude Code and the Claude app), OpenAI Codex, Cursor, GitHub Copilot, Gemini CLI, and other tools that follow the Agent Skills standard.
+- **Any skills tool with a terminal:** the same list minus the Claude app, because it runs commands on your computer.
+- **Claude:** written for Claude's own skill rules, in Claude Code or the Claude app.
+- **Claude Code:** uses Claude Code features, so it only runs there.
+
+I've tested these in Claude. In the other tools they use the same standard format but haven't been tested by me yet, so open an issue if something doesn't load.
 
 ## Install in Claude Code
 
@@ -31,7 +39,17 @@ That makes it available in every project. To add it to one project only, copy th
 2. Zip up just the one skill folder you want (for example `prompt-generator`).
 3. In Claude, open Settings, find the Skills section, and upload that zip.
 
-The two "Claude Code only" skills need a terminal, so they won't run in the app.
+The skills marked "with a terminal" or "Claude Code" won't run in the app.
+
+## Install in Codex, Cursor, Copilot, Gemini CLI, and others
+
+Each tool keeps skills in its own folder, so the simplest route is the free community [skills installer](https://github.com/vercel-labs/skills), which knows where each one looks. You need [Node.js](https://nodejs.org) installed. From a terminal in your project:
+
+```bash
+npx skills add humblecoachai/claude-skills --skill prompt-generator
+```
+
+It asks which tools to install into. Add `-g` to install for all your projects instead of just this one. You can also ask your coding agent to "install the prompt-generator skill from github.com/humblecoachai/claude-skills."
 
 ## How these are checked
 

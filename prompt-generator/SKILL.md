@@ -23,7 +23,7 @@ Take a rough idea, goal, or use case and turn it into a well-structured, verifia
 
 ## How to run this skill
 
-**If the user already gave a topic** (in Claude Code, anything typed after `/prompt-generator` arrives as `$ARGUMENTS`): skip Step 1. Treat it as the topic and jump to Step 2.
+**If the user already gave a topic** (for example, text typed after `/prompt-generator`): skip Step 1. Treat it as the topic and jump to Step 2.
 
 **Step 1: Open**
 

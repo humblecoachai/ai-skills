@@ -51,7 +51,7 @@ def check(folder):
     extra = sorted(set(meta) - allowed)
     if extra:
         why = "unknown to Claude Code" if code_only else (
-            "rejected by the Claude app upload; mark the skill 'compatibility: Claude Code only' or remove them")
+            "outside the open Agent Skills standard, so the Claude app and some other tools reject them; mark the skill 'compatibility: Claude Code only' or remove them")
         problems.append(f"fields {extra} are {why}")
 
     lines = text.count("\n") + 1

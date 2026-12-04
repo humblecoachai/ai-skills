@@ -4,7 +4,7 @@
 
 **When to use it:** Before publishing or sending AI-assisted work that's going out under your name or a client's, after you've confirmed you're allowed to use AI for it.
 
-**How to run it:** `/watermarks-remover path/to/file` in Claude Code. It needs a terminal, so it doesn't run in the Claude app.
+**How to run it:** `/watermarks-remover path/to/file` in Claude Code, or ask your coding agent to "remove watermarks from path/to/file" in Codex, Gemini CLI, Copilot, or Cursor. It needs a terminal, so it doesn't run in the Claude app.
 
 **Outputs:** A cleaned copy of the text or file, with a before and after check.
 

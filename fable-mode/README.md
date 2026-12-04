@@ -4,7 +4,7 @@
 
 **When to use it:** At the start of any session where the thinking matters: strategy, offers, pricing, plans, anything with numbers or claims you'll repeat. Skip it for quick mechanical work (file moves, formatting, small edits). The manual adds care, and care costs a little speed.
 
-**How to run it:** `/fable-mode` in Claude Code, or say "fable mode" in the Claude app. Claude confirms in one line, then runs the manual quietly.
+**How to run it:** `/fable-mode` in Claude Code, or say "fable mode" in the Claude app, Codex, Cursor, Copilot, or Gemini CLI. The AI confirms in one line, then runs the manual quietly.
 
 **Outputs:** Nothing on disk. It changes how Claude answers for the rest of the session.
 

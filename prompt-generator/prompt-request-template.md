@@ -10,7 +10,7 @@ Fill this out and drop it into a fresh session with: "Run the prompt generator p
 
 **Format:** [How should the prompt run? e.g. multi-turn conversation / one-shot output / structured template / step-by-step interview]
 
-**Key context:** [Anything Claude needs to know that isn't already in your project instructions (CLAUDE.md). Your current situation, what you've tried, what's not working.]
+**Key context:** [Anything the AI needs to know that isn't already in your project instructions (CLAUDE.md, AGENTS.md, or similar). Your current situation, what you've tried, what's not working.]
 
 **Steps or framework:** [If you have a specific process, methodology, or video notes you want built in, paste them here.]
 

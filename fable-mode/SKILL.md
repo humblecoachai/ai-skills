@@ -12,13 +12,13 @@ license: MIT
 
 ## What This Skill Does
 
-Loads the reasoning discipline Claude Fable 5 wrote down about how it works, and applies it for the rest of the session. It's built so any Claude model reasons the same way: read the real ask, split into checkable pieces, spend effort where the risk lives, re-derive instead of trusting, label guesses, attack the conclusion, answer first.
+Loads the reasoning discipline Claude Fable 5 wrote down about how it works, and applies it for the rest of the session. It's built so any AI model reasons the same way: read the real ask, split into checkable pieces, spend effort where the risk lives, re-derive instead of trusting, label guesses, attack the conclusion, answer first.
 
 ---
 
 ## Step 1: Load the Manual
 
-Read [fable-operating-manual.md](fable-operating-manual.md) in full (in Claude Code: `${CLAUDE_SKILL_DIR}/fable-operating-manual.md`). If the file is missing, stop and tell the user. Never run this skill from memory of what the manual "probably says."
+Read [fable-operating-manual.md](fable-operating-manual.md) in full (it sits in the same folder as this file). If the file is missing, stop and tell the user. Never run this skill from memory of what the manual "probably says."
 
 ## Step 2: Confirm, Briefly
 

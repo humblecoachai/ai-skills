@@ -1,9 +1,8 @@
 ---
 name: watermarks-remover
 description: Strips technical AI watermark signals from text, documents, and images you wrote or were hired to write, through a local copy of the open-source watermarks-remover service. It works in three layers (invisible Unicode, statistical text patterns, and file metadata). Use when someone asks to clean, inspect, or strip watermarks or AI metadata from a file before it's published, and always pair it with a real human rewrite.
-argument-hint: "[file path]"
 license: MIT
-compatibility: Claude Code only (calls a local service from a terminal)
+compatibility: Needs a terminal and the local watermarks-remover service. Works in Claude Code, Codex, Gemini CLI, Copilot, Cursor, and other agents that run shell commands. Not the Claude app.
 ---
 
 # Watermarks Remover
@@ -23,7 +22,7 @@ This removes technical watermark signals only. It does not replace a rewrite: a 
 | Layer | What it strips | Notes |
 |---|---|---|
 | A | Invisible Unicode, exotic spaces, bidi markers, tag characters | Deterministic. No content change. Run on everything. |
-| B | Statistical text watermarks: Claude SynthID-Text, OpenAI provenance, open-LLM Kirchenbauer-style | Rewrites phrasing to shift token distributions. Review output before using. |
+| B | Statistical text watermarks: Google SynthID-Text, OpenAI provenance, open-LLM Kirchenbauer-style | Rewrites phrasing to shift token distributions. Review output before using. |
 | File metadata | C2PA, EXIF, XMP from PNG/JPEG/SVG/PDF/DOCX/HTML/MD | Check whether non-AI metadata (dates, camera) matters before stripping all. |
 
 ---
